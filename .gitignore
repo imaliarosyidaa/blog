@@ -41,3 +41,7 @@ yarn-error.log
 /boost.json
 /opencode.json
 /opencode.jsonc
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
